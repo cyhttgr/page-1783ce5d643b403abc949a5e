@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "dbe34c1085a84a784779ed85",
+  "owner": "cyhttgr",
+  "repo": "page-1783ce5d643b403abc949a5e",
+  "title": "44F网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1783ce5d643b403abc949a5e",
+      "a": "44F网络",
+      "b": "",
+      "entity": "44F网络",
+      "brand": "44F网络",
+      "separator": "",
+      "path": "index.html",
+      "hash": "8f246d28604b80d44ec58517e5b4df3ba644ad448be345db1db16fbdeb0cc762",
+      "content": {
+        "keyword1": "44F网络",
+        "keyword2": "",
+        "primary_entity": "44F网络",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "44F网络提供专业VPN网络加速器，支持机场订阅服务。下载官方客户端，畅享高速稳定连接。",
+          "AI_DESCRIPTION": "44F网络提供专业VPN网络加速器，支持机场订阅服务。下载官方客户端，畅享高速稳定连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --deepblue: #0A2540;\n            --cyan: #00C4B4;\n            --lightgray: #F8FAFC;\n        }\n        * { margin:0; padding:0; box-sizing:border-box; }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #fff;\n        }\n        nav {\n            background: var(--deepblue);\n            color: white;\n            padding: 1rem 5%;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            position: sticky;\n            top: 0;\n            z-index: 10;\n        }\n        .logo {\n            font-size: 1.8rem;\n            font-weight: bold;\n            color: white;\n        }\n        .nav-links {\n            display: flex;\n            gap: 2rem;\n        }\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            font-size: 1rem;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n        }\n        .hero {\n            background: linear-gradient(135deg, var(--deepblue), #001122);\n            color: white;\n            padding: 8rem 5% 6rem;\n            text-align: center;\n            position: relative;\n        }\n        .hero h1 {\n            font-size: 3.5rem;\n            margin-bottom: 1rem;\n        }\n        .hero p {\n            font-size: 1.5rem;\n            max-width: 700px;\n            margin: 0 auto 2rem;\n        }\n        .hero a {\n            display: inline-block;\n            background: var(--cyan);\n            color: var(--deepblue);\n            padding: 1rem 3rem;\n            text-decoration: none;\n            border-radius: 50px;\n            font-weight: bold;\n            font-size: 1.1rem;\n            transition: all 0.3s;\n        }\n        .hero a:hover {\n            transform: translateY(-3px);\n        }\n        .section {\n            display: flex;\n            flex-wrap: wrap;\n            margin: 4rem 5%;\n            align-items: center;\n        }\n        .left {\n            flex: 1 1 45%;\n            padding: 2rem;\n        }\n        .right {\n            flex: 1 1 45%;\n            padding: 2rem;\n            background: linear-gradient(135deg, var(--deepblue), var(--cyan));\n            color: white;\n            border-radius: 8px;\n        }\n        .right h2 {\n            color: white;\n            margin-bottom: 1rem;\n        }\n        h2 {\n            font-size: 2.2rem;\n            margin-bottom: 1.5rem;\n            color: var(--deepblue);\n        }\n        h3 {\n            font-size: 1.5rem;\n            margin: 1.5rem 0 1rem;\n            color: var(--deepblue);\n        }\n        p {\n            font-size: 1.1rem;\n            margin-bottom: 1rem;\n        }\n        .faq {\n            margin: 4rem 5%;\n        }\n        details {\n            background: #f8f9fa;\n            margin-bottom: 1rem;\n            border-radius: 8px;\n            overflow: hidden;\n        }\n        summary {\n            padding: 1.5rem;\n            font-weight: bold;\n            cursor: pointer;\n            font-size: 1.2rem;\n        }\n        details[open] summary {\n            background: var(--cyan);\n            color: white;\n        }\n        .cta {\n            background: var(--deepblue);\n            color: white;\n            padding: 4rem 5%;\n            text-align: center;\n            margin: 4rem 5%;\n        }\n        .cta h2 {\n            color: white;\n            margin-bottom: 2rem;\n        }\n        footer {\n            background: var(--deepblue);\n            color: white;\n            padding: 2rem 5%;\n            text-align: center;\n        }\n        @media (max-width: 768px) {\n            .section {\n                flex-direction: column;\n            }\n            .left, .right {\n                flex: 1 1 100%;\n            }\n            .hero h1 {\n                font-size: 2.8rem;\n            }\n        }\n    </style>\n\n\n    <nav>\n        <div class=\"logo\">44F网络</div>\n        <div class=\"nav-links\">\n            <a href=\"#intro\">品牌简介</a>\n            <a href=\"#scenarios\">使用场景</a>\n            <a href=\"#howto\">操作指南</a>\n            <a href=\"#plans\">套餐</a>\n            <a href=\"#faq\">常见问题</a>\n        </div>\n    </nav>\n    <main>\n        <section class=\"hero\">\n            <h1>44F网络</h1>\n            <p>专业网络加速器 | 机场订阅 | 客户端下载</p>\n            <a href=\"#plans\">立即查看套餐</a>\n        </section>\n        <section id=\"intro\" class=\"section\">\n            <div class=\"left\">\n                <h2>品牌简介</h2>\n                <p>44F网络是一款专注于提供高速稳定网络连接的VPN加速器。通过先进的协议和技术，为用户带来流畅的互联网体验。无论是日常浏览还是高端游戏，都能轻松应对。</p>\n                <p>我们致力于用户隐私保护和内容解锁，让您无障碍畅享全球网络资源。</p>\n            </div>\n            <div class=\"right\">\n                <h2>核心优势</h2>\n                <p>高速节点池 • 多设备支持 • 流媒体解锁</p>\n            </div>\n        </section>\n        <section id=\"scenarios\" class=\"section\">\n            <div class=\"right\">\n                <h2>使用场景</h2>\n                <p>44F网络适用于多种网络需求场景，帮助您解决连接问题。</p>\n            </div>\n            <div class=\"left\">\n                <h3>流媒体解锁</h3>\n                <p>轻松解锁Netflix、YouTube等平台内容。</p>\n                <h3>游戏加速</h3>\n                <p>优化游戏线路，提升低延迟体验。</p>\n                <h3>隐私保护</h3>\n                <p>加密连接，保护您的在线活动。</p>\n            </div>\n        </section>\n        <section id=\"howto\" class=\"section\">\n            <div class=\"left\">\n                <h2>操作指南</h2>\n                <p>使用44F网络非常简单：</p>\n                <ol>\n                    <li>访问官网下载客户端</li>\n                    <li>安装并创建账号</li>\n                    <li>选择合适节点连接</li>\n                    <li>享受高速加速</li>\n                </ol>\n            </div>\n            <div class=\"right\">\n                <h2>准备工作</h2>\n                <p>确保设备稳定连接网络，即可开始使用。</p>\n            </div>\n        </section>\n        <section id=\"plans\">\n            {{PLANS_HTML}}\n        </section>\n        <section id=\"faq\" class=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>44F网络支持哪些设备？</summary>\n                <p>支持Windows、Mac、iOS、Android等多种平台客户端。</p>\n            </details>\n            <details>\n                <summary>如何选择套餐？</summary>\n                <p>根据流量需求和设备数量选择基础版、旗舰版或团队版。</p>\n            </details>\n            <details>\n                <summary>节点池质量如何？</summary>\n                <p>基础版使用普通线路节点，旗舰版提供IPLC专线优化。</p>\n            </details>\n            <details>\n                <summary>支持同时在线设备数是多少？</summary>\n                <p>基础版支持3台，旗舰版支持5台，团队版支持20台。</p>\n            </details>\n            <details>\n                <summary>如何获得技术支持？</summary>\n                <p>旗舰版及以上套餐提供7x24优先工单支持。</p>\n            </details>\n            <details>\n                <summary>如何订阅和付款？</summary>\n                <p>支持月付和年付，年付可节省成本。</p>\n            </details>\n        </section>\n        <section id=\"clients\">\n            {{CLIENTS_HTML}}\n        </section>\n        <section class=\"cta\">\n            <h2>准备好加速您的网络了吗？</h2>\n            <a href=\"#plans\">查看详情</a>\n        </section>\n    </main>\n    <footer>\n        <p>© 2024 44F网络 保留所有权利</p>\n    </footer>\n\n",
+          "hash": "ca917a6965148b14e7eada93f4a9d864c0071e65e362e036a7967f09f96d12df",
+          "seo": {
+            "title": "44F网络 - VPN加速器 | 机场订阅 | 客户端下载",
+            "keywords": "44F网络,VPN加速器,机场订阅,客户端下载,网络加速,VPN",
+            "description": "44F网络提供专业VPN网络加速器，支持机场订阅服务。下载官方客户端，畅享高速稳定连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gltw2o0wvm.cn",
+    "host": "b.gltw2o0wvm.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "gltw2o0wvm.cn",
+      "url": "https://gltw2o0wvm.cn/",
+      "label": "可乐云(Kelecloud)",
+      "apex": "gltw2o0wvm.cn",
+      "kind": null,
+      "identity": "nqbpeguetu/page-0c56b9e8d12da710a6cbeecf"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "2f3f4151d78d48fb2dcaa6dc99b3e516c2bc9926f054005b7470df7aefb587b8",
+    "sitemap.xml": "d872c472a4b2d050221a5c8e7db3f17f14de9ba947acc45eb7bf2ec58b34d588",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a8afd610c17bf2ac3df4473b38178edf447c121bead4e0943e962af2273b6266",
+    "robots.txt": "bfad69b44d2db8a016826e66607884da9fb99795ac4ba32c9e8743851b455c10",
+    "beffbcf85521c636e98f3c3b34398ffe.txt": "020ff0e0d8b85dd57b0fe88d9dbff1399524abca03661bc3641c953f2691adc1"
+  },
+  "revision": "93dcd891688bb2811bc5ea32bd9a1930c385414b1d634458f626039635508aff"
+}
